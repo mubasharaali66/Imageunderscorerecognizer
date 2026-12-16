@@ -1,0 +1,31 @@
+# Image-Recognizer
+
+Building AI course project
+
+## Summary
+
+Image Recognizer is an automated tool designed to identify and classify objects within digital images. It makes visual analysis faster by taking any standard photo and instantly predicting what is inside it. The system displays the top three most likely object names along with confidence scores, helping users quickly sort and understand image content.
+
+## Background
+
+Manually organizing, labeling, and identifying items across large collections of photos can be slow and tedious. This problem is common for content creators, digital archivists, and anyone managing big media libraries. My personal motivation stems from wanting to build a practical, lightweight tool that automates basic visual recognition without requiring expensive hardware or complex setup. Image Recognizer aims to: Save time by automatically generating accurate labels for raw images. Provide immediate object predictions using pre-trained intelligence. Make computer vision accessible and easy to test on standard devices.
+
+## How is it used?
+
+Image Recognizer is used by providing an input image file (such as `image.jpg`) to the script. The system automatically adjusts the photo dimensions to 224x224 pixels and prepares the color values for analysis. It then scans the visual features and prints out the top three detected object categories alongside their probability percentages. This solution is ideal for automated photo tagging, organizing digital galleries, or anyone looking to integrate basic object detection into their workflow.
+
+## Data sources and AI Methods
+
+The tool uses user-provided image files as its primary input. It employs **MobileNetV2**, a pre-trained Convolutional Neural Network (CNN) from TensorFlow and Keras, to analyze visual patterns. The model relies on weights trained on the **ImageNet** dataset, which contains over a million labeled images across 1,000 everyday categories. MobileNetV2 was selected because it balances strong recognition accuracy with fast processing speed on regular devices.
+
+## Challenges
+
+Image Recognizer may face challenges such as: Reduced accuracy when objects are poorly lit, blurry, or captured from unusual angles. Limited recognition scope, as the system can only identify the 1,000 categories included in the ImageNet dataset. Difficulty handling crowded scenes where multiple distinct objects overlap in a single frame.
+
+## Whats next?
+
+To enhance Image Recognizer, future developments could include: A simple web or mobile interface allowing users to upload images directly from their browser. Live camera integration for real-time object detection. Custom model fine-tuning so the system can recognize specialized or local items not covered by standard datasets.
+
+## Acknowledgments
+
+Inspiration from everyday digital media management challenges and automated tagging tools. Pre-trained neural network architecture and dataset weights provided by TensorFlow, Keras, and ImageNet. AI technique guidance from the Building AI course materials.
