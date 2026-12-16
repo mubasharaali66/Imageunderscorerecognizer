@@ -1,2 +1,4 @@
-#Summary
-This project is a simple Building AI course project built for image recognition. It uses the MobileNetV2 model to classify and identify images.
+​Summary
+​This Building AI course project is designed to build a simple and effective image recognition system. The core objective is to take an input image, process it, and identify the objects within it automatically. To achieve this, the project utilizes MobileNetV2, a pre-trained convolutional neural network (CNN) model available through TensorFlow/Keras, leveraging the ImageNet dataset weights for accurate feature extraction and classification.
+​In this workflow, the system accepts a user-provided image (such as 'image.jpg'), resizes it to the standard 224x224 dimensions required by the network, and preprocesses the pixel values to match the model's expectations. The MobileNetV2 framework then analyzes the image features and outputs a probability distribution across various object categories. Finally, the system decodes these predictions to display the top three most likely identified classes along with their confidence scores.
+​This project demonstrates practical machine learning principles by integrating image processing with deep learning inference, offering a foundational template for real-world computer vision applications such as automated tagging, object detection, and visual search
